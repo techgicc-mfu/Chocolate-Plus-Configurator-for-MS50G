@@ -1,0 +1,55 @@
+:root { color-scheme: dark; font-family: 'Segoe UI', system-ui, sans-serif; background:#111318; color:#f1f5f9; }
+* { box-sizing: border-box; }
+body { margin:0; background:#111318; }
+.shell { max-width: 1100px; margin: 0 auto; padding: 16px 20px 40px; }
+.top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+h1 { font-size: 22px; margin: 0; } h1 span { font-size: 14px; color:#8b97ab; font-weight:400; }
+.top-right { display:flex; gap:10px; align-items:center; }
+.badge { padding:4px 10px; border-radius:99px; border:1px solid #444; font-size:13px; color:#aab; }
+.badge.ok { border-color:#2ea043; color:#3fb950; }
+.status { color:#8b97ab; font-size:13px; margin: 8px 0 14px; }
+button { background:#1c2230; color:#f1f5f9; border:1px solid #333c52; border-radius:8px; padding:8px 14px; cursor:pointer; font-size:14px; }
+button:hover:not(:disabled) { border-color:#5b8def; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+button.primary { background:#1f8a4c; border-color:#2ea043; font-weight:700; }
+.tabs { display:flex; gap:8px; margin-bottom: 14px; }
+.tabs .on { background:#243b66; border-color:#5b8def; }
+.intro { color:#cbd5e1; line-height:1.5; }
+.row { display:flex; gap:18px; flex-wrap:wrap; align-items:center; margin:12px 0; }
+label { display:inline-flex; gap:6px; align-items:center; font-size:13px; color:#cbd5e1; }
+input, select { background:#0d1017; color:#f1f5f9; border:1px solid #333c52; border-radius:6px; padding:5px 8px; font-size:14px; }
+input[type=number] { width: 72px; }
+.switch-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:12px; }
+.switch-card { background:#171b25; border:1px solid #262b38; border-radius:12px; padding:12px; }
+.switch-card h3 { margin:0 0 6px; } .switch-card h4 { margin:10px 0 4px; font-size:12px; color:#8b97ab; text-transform:uppercase; }
+.action-editor { display:flex; flex-direction:column; gap:6px; }
+.action-summary { font-size:12px; color:#7dd3a0; }
+.warnings { color:#f0b263; font-size:13px; }
+.exp { background:#171b25; border:1px solid #262b38; border-radius:12px; padding:12px 14px; margin:12px 0; }
+.exp h3 { margin:0 0 6px; } .found { color:#3fb950; } .saved { color:#7dd3a0; font-size:13px; }
+.presses { font-family: Consolas, monospace; font-size:13px; padding-left:18px; }
+.dim { color:#667; }
+.progress { margin:14px 0; font-size:13px; color:#aab; }
+.bar { height:8px; background:#232938; border-radius:4px; overflow:hidden; margin-bottom:4px; }
+.bar div { height:100%; background:#3fb950; transition: width .1s; }
+.result { padding:10px 14px; border-radius:8px; margin:12px 0; font-size:14px; }
+.result.ok { background:#10281a; border:1px solid #2ea043; } .result.bad { background:#2a1214; border:1px solid #c0392b; }
+.monitor { margin-top:20px; background:#0d1017; border:1px solid #262b38; border-radius:12px; padding:10px 14px; }
+.monitor h3 { margin:0 0 6px; font-size:14px; } .monitor ul { list-style:none; margin:0; padding:0; font-family:Consolas,monospace; font-size:13px; color:#7dd3a0; max-height:220px; overflow:auto; }
+.fst { margin-top:22px; background:#171b25; border:1px solid #262b38; border-radius:12px; padding:12px 14px; }
+.fst h3 { margin:0 0 6px; }
+.fst-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; margin:10px 0; }
+.fst-sw { border:2px solid #333c52; border-radius:10px; padding:8px; }
+.fst-name { text-align:center; font-weight:700; font-size:20px; margin-bottom:6px; }
+.fst-cell { border:1px solid #333c52; border-radius:8px; padding:6px 8px; margin-top:6px; font-size:12px; color:#aab; display:flex; flex-direction:column; gap:2px; transition: background 120ms; }
+.fst-cell.seen { border-color:#3fb950; color:#3fb950; }
+.fst-cell.flash { background:#3fb950; color:#000; }
+.fst-cell.none { opacity:.4; }
+.fst-count { font-size:13px; color:#cbd5e1; }
+.fst-expr { margin:8px 0 12px; font-size:13px; }
+.fst-log { list-style:none; padding:0; margin:8px 0; font-family:Consolas,monospace; font-size:13px; }
+.good { color:#3fb950; } .warn { color:#f0883e; }
+@media (max-width:720px){ .fst-grid { grid-template-columns: repeat(2,1fr);} }
+
+.vp1-card { margin: 12px 0; max-width: none; }
+.vp1-card select, .vp1-card input[type="number"] { margin-left: 6px; }
